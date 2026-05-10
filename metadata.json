@@ -1,0 +1,6 @@
+{
+  "name": "VisionCraft",
+  "description": "An AI-powered creative studio to generate images in various styles, enhance prompts, and animate them into cinematic videos with music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
